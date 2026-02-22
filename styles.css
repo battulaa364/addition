@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");i
+image{
+    background-size: 50%;
+
+}
+.number{
+   color: #323f4b;
+    background-color: #cbd2d9;
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+    border-style: solid;
+    border-width: 5px;
+    border-color: #e4e7eb;
+    border-radius: 12px;
+    padding-left: 10px;
+    padding-right: 15px;
+}
+.operator{
+    width:200px;
+     padding-left: 10px;
+    padding-right: 15px;
+    font-size:30px;
+}
+.user-input{
+    width:30px;
+    color: #323f4b;
+    background-color: #cbd2d9;
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+    border-style: solid;
+    border-width: 5px;
+    border-color: #e4e7eb;
+    border-radius: 12px;
+    width:50px;
+     padding-left: 10px;
+    padding-right: 10px;
+
+
+   
+}
+.check{
+     
+    color:aliceblue;
+    background-color:darkgreen;
+    width:80px;
+ padding-left: 10px;
+    padding-right: 15px;
+    border-radius: 10px;
+    border-bottom: #323f4b;
+    border-right:  #323f4b;
+    font-size: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 10px;
+    margin-right: 15px;
+
+
+}
+.restart{
+       
+    color:aliceblue;
+    background-color:darkgreen;
+    width:80px;
+ padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+    border-bottom: #323f4b;
+    border-right:  #323f4b;
+    font-size: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 20px;
+    margin-right: 20px;
+    
+}
+.restart:hover{
+    background-color:brown;
+}
+.check:hover{
+    background-color:brown;
+}
+.container{
+    background-color:beige;
+    width:30%;
+    margin:30px;
+    margin-right: 40px;
+    margin-left: 40px;
+    padding:40px;
+   display: center;
+   text-align: center;
+   
+}
